@@ -79,6 +79,7 @@ My research focuses on Trustworthy AI, Multimodal AI, and Social Intelligence, a
 <!-- Recent news: move older items into news-archive below. -->
 - **Nov 2026** — Serving as an Area Chair for CVPR 2027.
 - **Oct 2026** — One paper accepted to WACV 2027.
+- **Oct 2026** — Recognized as a Top Area Chair at NeurIPS 2026!
 - **Oct 2026** — Invited talks at Academia Sinica, NTHU, and CGU.
 - **Sep 2026** — One paper accepted to NeurIPS 2026.
 - **Sep 2026** — Invited talk at ASUS Future Fest.
@@ -126,6 +127,7 @@ My research focuses on Trustworthy AI, Multimodal AI, and Social Intelligence, a
 
 ## Honors & Awards
 
+- **[NeurIPS 2026 Top Area Chair](https://neurips.cc/Conferences/2026/ProgramCommittee)**, NeurIPS 2026
 - **[Yushan Young Fellow (玉山青年學者)](https://yushan.project.edu.tw/TopTalent/EN)**, Ministry of Education, Taiwan, 2025
 - **[CVPR 2025 Outstanding Reviewer](https://cvpr.thecvf.com/Conferences/2025/ProgramCommittee)**, IEEE/CVF CVPR 2025
 - **[Government Scholarship to Study Abroad (教育部留學獎學金)](https://depart.moe.edu.tw/ED2500/cp.aspx?n=ECEA48027CA1AA4E&s=FDC3BA2C714CD75F)**, Ministry of Education, Taiwan, 2020
