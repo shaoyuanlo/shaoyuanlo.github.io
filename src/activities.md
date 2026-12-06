@@ -10,8 +10,8 @@ title: Academic Activities
 
 ### Organizing Committee
 
-- AVSS 2027 (Industrial Chair)
-- AVSS 2025 (Tutorial Chair)
+- [AVSS 2027](https://www.avss2027.org/) (Industrial Chair)
+- [AVSS 2025](https://sites.google.com/view/avss2025-tw) (Tutorial Chair)
 - [AUTOPILOT Workshop](https://www.autopilot-cvpr.net/) @ CVPR 2026
 - [2nd Workshop on the Challenge Of Out Of Label (2COOL)](https://2coool.net/) @ ICCV 2025
 
@@ -30,8 +30,8 @@ title: Academic Activities
 
 ### Reviewer
 
-- **Journals:** IEEE T-PAMI, IEEE T-IP, IEEE RA-L, IEEE T-CSVT, IEEE T-SMC, IEEE T-ETCI, IEEE SPL, IEEE JETCAS, IJCV, TMLR, Pattern Recognition, Neurocomputing, Medical Physics
-- **Conferences:** CVPR, ICCV, ECCV, NeurIPS, ICML, ICLR, ACL Rolling Review, ICASSP, AAAI, IJCAI, ACM MM, ACM MM Asia, WACV, ACCV, ICIP, ICPR, Interspeech, AVSS
+- **Journals:** IEEE T-PAMI, IEEE T-IP, IEEE RA-L, IEEE T-CSVT, IEEE T-SMC, IEEE T-VT, IEEE T-ETCI, IEEE SPL, IEEE JETCAS, IJCV, TMLR, Pattern Recognition, Neurocomputing, Medical Physics
+- **Conferences:** CVPR, ICCV, ECCV, NeurIPS, ICML, ICLR, ACL Rolling Review, ICASSP, AAAI, IJCAI, ACM MM, ACM MM Asia, WACV, ACCV, ICIP, ICPR, Interspeech, RSS, AVSS
 
 ---
 
@@ -75,7 +75,7 @@ title: Academic Activities
 
 ## Public Talks
 
-- **生成式AI禁不起的誘惑**
+- **生成式 AI 禁不起的誘惑**
   - Dec 20, 2025 — **[教育部公費學人俱樂部](https://twgps.moe.edu.tw/Post/21610)**. Host: 教育部國際及兩岸教育司. [[Slides]({{ '/files/talks/生成式AI禁不起的誘惑.pdf' | url }})]
 - **在美國最危險的城市進化**
   - Nov 15, 2025 — **[教育部鼓勵出國留遊學宣導說明會](https://www.youtube.com/watch?v=KNsbakx08w8)**. Host: 教育部國際及兩岸教育司. [[Slides]({{ '/files/talks/在美國最危險的城市進化.pdf' | url }})]
