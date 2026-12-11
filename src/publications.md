@@ -91,7 +91,7 @@ Chunhui Zhang, Zhongyu Ouyang, Kwonjoon Lee, Nakul Agarwal, Sean Dae Houlihan, S
 
 *International Conference on Machine Learning (**ICML**)*, 2025 · **Spotlight**
 
-[Paper](https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhang25bk/zhang25bk.pdf) / [arXiv](https://arxiv.org/abs/2506.01301) / [Code](https://github.com/chunhuizng/scale-bayesian-planner) / [Poster]({{ '/files/papers/MMToM_poster.png' | url }})
+[Paper](https://openreview.net/pdf?id=2dz6psiiA0) / [arXiv](https://arxiv.org/abs/2506.01301) / [Code](https://github.com/chunhuizng/scale-bayesian-planner) / [Poster]({{ '/files/papers/MMToM_poster.png' | url }})
 
 ### Filter Images First, Generate Instructions Later: Pre-Instruction Data Selection for Visual Instruction Tuning
 
